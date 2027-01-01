@@ -1,62 +1,34 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=4000&pause=1000&background=FFFFFF00&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Tunx;Welcome+to+my+GitHub+profile)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1000&background=FFFFFF00&center=true&vCenter=true&width=480&height=42&lines=Hi%2C+I'm+Tunx;Welcome+to+my+GitHub+profile)](https://git.io/typing-svg)
 
-[![Website](https://img.shields.io/badge/Website-tunx.io.vn-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://tunx.io.vn)
-[![Atsuko](https://img.shields.io/badge/Atsuko-Invite%20Bot-2A5B7C?style=for-the-badge&logo=discord&logoColor=white)](https://tunx.io.vn/atsuko)
-[![Discord](https://img.shields.io/badge/Discord-@tunx__-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/677792501410693120)
+[![Website](https://img.shields.io/badge/tunx.io.vn-111827?style=flat-square&logo=vercel&logoColor=white)](https://tunx.io.vn)
+[![Atsuko](https://img.shields.io/badge/Invite_Atsuko-2A5B7C?style=flat-square&logo=discord&logoColor=white)](https://tunx.io.vn/atsuko)
+[![Discord](https://img.shields.io/badge/@tunx__-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/677792501410693120)
 
 </div>
 
 ```ts
 class TunxxVN {
   name = "Tunx"; // as if i'd give you my full name
-  role = "student developer & ai enthusiast";
-  school = "Nguyen Huu Huan High School";
+  role = "student developer";
+  location = "Vietnam";
   focus = ["ai/ml", "discord bots", "minecraft servers"];
+  goal = "studying ai/ml in university";
   hobbies = ["Football", "yapping", "Artificial Intelligence"];
   status = "building Atsuko & running Aeris";
 }
 ```
 
-<h3 align="center">Tech Stack</h3>
-
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="120"><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
-      <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><strong>Web</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-      <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="120"><strong>Tools</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/git-%23F05032.svg?style=flat&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/VS%20Code-%230078d7.svg?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjava%2Cnodejs%2Cnextjs%2Ctailwind%2Cpytorch%2Cpostgres%2Cgit%2Cgradle&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjava%2Cnodejs%2Cnextjs%2Ctailwind%2Cpytorch%2Cpostgres%2Cgit%2Cgradle&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,py,java,nodejs,nextjs,tailwind,pytorch,postgres,git,gradle" alt="Tech Stack" />
+</picture>
 
-</div>
-
-<h3 align="center">Contribution Snake</h3>
-
-<div align="center">
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TunxxVN/TunxxVN/output/github-contribution-grid-snake-dark.svg" />
@@ -64,14 +36,14 @@ class TunxxVN {
   <img alt="github contribution snake" src="https://raw.githubusercontent.com/TunxxVN/TunxxVN/output/github-contribution-grid-snake.svg" />
 </picture>
 
-</div>
-
-<h3 align="center">Connect</h3>
-
-<div align="center">
+<br />
 
 <a href="https://discord.com/users/677792501410693120">
-  <img src="https://lanyard.cnrad.dev/api/677792501410693120?idleMessage=Vibin'%20in%20idle%20mode" alt="Discord Presence" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/677792501410693120?hideDiscrim=true&bg=0d1117&borderRadius=10px&idleMessage=Vibin'%20in%20idle%20mode" />
+    <source media="(prefers-color-scheme: light)" srcset="https://lanyard.cnrad.dev/api/677792501410693120?hideDiscrim=true&theme=light&bg=ffffff&borderRadius=10px&idleMessage=Vibin'%20in%20idle%20mode" />
+    <img src="https://lanyard.cnrad.dev/api/677792501410693120?hideDiscrim=true&idleMessage=Vibin'%20in%20idle%20mode" alt="Discord Presence" />
+  </picture>
 </a>
 
 </div>
